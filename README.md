@@ -5,7 +5,7 @@ You can use this simple website to predict your chances of getting placed. Remem
 A live machine learning web application that predicts a student's campus placement probability based on their CGPA and IQ metrics. 
 
 ## 🚀 Live Demo
-👉 **[Insert your live Streamlit web link here once deployed!]**
+👉 https://college-placement-predictor-3x2qkjp6mqwpwyrkyqrfqg.streamlit.app/
 
 ## 📊 Dataset
 The model was trained on the popular **College Placement Dataset** from Kaggle, which analyzes historical student data matching academic performance against hiring outcomes.
